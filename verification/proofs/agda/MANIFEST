@@ -5,3 +5,4 @@
 # (Agda 2.6.3). 2026-11-12: Properties.agda made self-contained (no library
 # imports; the pinned agda-stdlib does not build), rechecked with Agda 2.6.3.
 verification/proofs/agda|Properties.agda|gated| compiles under `agda --safe --without-K --cubical-compatible`
+verification/proofs/agda|Friction.agda|gated| compiles under `agda --safe --without-K --cubical-compatible -W error` (Agda 2.9.0, 2026-12-25)
