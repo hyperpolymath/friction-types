@@ -1,7 +1,7 @@
 -- SPDX-License-Identifier: MPL-2.0
 -- Copyright (c) 2026 Jonathan D.A. Jewell (hyperpolymath)
 --
--- Friction: a first core for friction-types.
+-- Proposal: a possible core for friction types, not the agreed definition.
 --
 -- SOURCE NOTE. On 2026-12-25 this repository held no definition of
 -- friction at all: it is an unfilled template (README.adoc line 4 is

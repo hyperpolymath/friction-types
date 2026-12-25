@@ -52,7 +52,7 @@ them.
 |===
 | ID | Claim (and the artefact that proves or tests it) | Token | PWG | Rocq leg | Lean leg | Receipt
 
-| FT-1 | For the proposed flow core in `verification/proofs/agda/Friction.agda` (skip, ask, sequence, choice; the repository had no definition of friction to transcribe): `p ⊢ n` holds exactly when `cost p ≤ n` (`typed⇔`); every run stays within a typed bound (`sound`); friction adds under sequence (`seq-law`); `skip` is a two-sided unit for typing; `ask ⨾ ask` has no bound 1 (`not-free`) | `proven` | `ungraded` | not started | not started | none (checked by hand with Agda 2.9.0 on 2026-12-25; no pinned headless run)
+| — | No claims yet | — | — | — | — | —
 |===
 
 == Trust boundary
