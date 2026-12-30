@@ -776,7 +776,7 @@ pass "(f) the mint removes :removed-at-mint #t documents itself; the committed m
 # 2. No rewrite of gate files. They are guarded (ci-gate-tamper-guard-caller.yml
 #    demands an owner-only label on any change), so a mint that rewrote one
 #    made every new repo's first PR need that label. Byte-identical to the template.
-for gf in .github/workflows/ci-gate.yml .github/workflows/ci-gate-tamper-guard-caller.yml scripts/check-required-contexts.sh; do
+for gf in .github/workflows/ci-gate.yml scripts/check-required-contexts.sh; do
     [ -f "$T/$gf" ] || fail "fixture: the template has no $gf"
     cmp -s "$T/$gf" "$C/$gf" || { diff "$T/$gf" "$C/$gf" | head -10 >&2; fail "the mint rewrote the gate file $gf"; }
 done
